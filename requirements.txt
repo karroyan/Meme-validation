@@ -1,0 +1,10 @@
+numpy
+Pillow
+matplotlib
+openai>=1.0.0
+torch
+torchvision
+transformers
+vllm
+qwen-vl-utils
+FlagEmbedding

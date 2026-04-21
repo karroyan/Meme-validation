@@ -1,0 +1,5 @@
+local_env.sh
+__pycache__/
+*.pyc
+logs/
+generated_meme/
